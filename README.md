@@ -1,5 +1,11 @@
 # Sales Prediction using Python
 
+## Live Demo
+
+🚀 Click Here to use the Streamlit App:
+[Sales Prediction App]https://dishasawant3003-a11y-codealpha-task2-sales-predictio-app-1jzkaf.streamlit.app/
+
+
 ## Project Overview
 This project predicts product sales based on advertising expenditure across different media channels such as TV, Radio, and Newspaper advertisements.
 
@@ -62,6 +68,7 @@ streamlit run app.py
 - Algorithm: Linear Regression
 - Evaluation Metric: R² Score
 - Model Accuracy: Approximately 90%
+
 
 ## Author
 Disha Sawant
